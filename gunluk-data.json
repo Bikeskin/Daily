@@ -1465,30 +1465,38 @@
   },
   "2026-12-01": {
     "is": [],
+    "hayat": []
+  },
+  "2026-12-02": {
+    "is": [],
+    "hayat": []
+  },
+  "2026-12-03": {
+    "is": [],
     "hayat": [
       {
         "text": "kuveyt zad hesabı aç",
         "done": false,
         "carried": true,
-        "id": 1796154995840.5479
+        "id": 1796310747072.8723
       },
       {
         "text": "Cold brew yap",
         "done": false,
         "carried": true,
-        "id": 1796154995840.549
+        "id": 1796310747072.3877
       },
       {
         "text": "Milletten eşyalarını topla batu kemer ayakkabı, taner matkap, özge huddy, tenis raketleri",
         "done": false,
         "carried": true,
-        "id": 1796154995840.126
+        "id": 1796310747072.2617
       },
       {
         "text": "Karınca ilacı ve evi ilaçla",
         "done": false,
         "carried": true,
-        "id": 1796154995840.856
+        "id": 1796310747072.5337
       }
     ]
   }
